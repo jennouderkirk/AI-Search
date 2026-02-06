@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Camper RV Sales | AI Inventory Search Assistant</title>
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-bar">
+        <div class="logo">Happy Camper RV Sales</div>
+        <div class="contact-info">
+          <span>Sales: (208) 555-0199</span>
+          <span>Open Mon-Sat 9am-6pm</span>
+        </div>
+      </div>
+    </header>
+    <nav class="primary-nav">
+      <ul>
+        <li><a href="../index.html">Shop RVs</a></li>
+        <li><a href="#">Specials</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Financing</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="page">
+      <section class="page-heading">
+        <h1>Try Happy Camper AI Inventory Search Assistant</h1>
+        <p>
+          Tell us what you need in an RV and our AI assistant will guide your search,
+          refining the results in real time. Use the chat to narrow by budget, layout,
+          tow rating, or destination.
+        </p>
+      </section>
+
+      <div class="assistant-layout">
+        <aside class="panel assistant-chat">
+          <h2>AI Search Chat</h2>
+          <div class="assistant-tools">
+            <span>24 results per page</span>
+            <span>Smart suggestions</span>
+            <span>Favorites sync</span>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <div class="chat-message assistant">
+              Hi there! Tell me the RV type, budget, and must-have features.
+            </div>
+            <div class="chat-message user">
+              Looking for a bunkhouse under $45k with solar prep.
+            </div>
+            <div class="chat-message assistant">
+              Great! I will filter for bunkhouse layouts under $45k with solar
+              readiness. Want to prioritize lightweight models?
+            </div>
+          </div>
+          <form class="chat-input" id="chat-form">
+            <textarea
+              id="chat-input"
+              placeholder="Example: Family bunkhouse, under $40k, Boise pickup..."
+            ></textarea>
+            <button type="submit">Send</button>
+          </form>
+          <div class="suggested-prompts">
+            <button class="prompt-chip" type="button" data-prompt="Show me fifth wheels that sleep 4 under $60k.">
+              Fifth wheel for two, under $60k
+            </button>
+            <button class="prompt-chip" type="button" data-prompt="I need a lightweight travel trailer under 6,000 lbs.">
+              Lightweight under 6,000 lbs
+            </button>
+            <button class="prompt-chip" type="button" data-prompt="Any toy haulers with a separate garage and solar prep?">
+              Toy haulers with solar
+            </button>
+          </div>
+        </aside>
+
+        <section class="results">
+          <div class="results-toolbar">
+            <div class="results-count">
+              Showing <strong id="assistant-results-count">0</strong> of
+              <strong id="assistant-total-count">0</strong> matches
+            </div>
+            <div class="toolbar-controls">
+              <div class="sort-control">
+                <label for="assistant-sort">Sort by</label>
+                <select id="assistant-sort">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="length-short">Length: Short to Long</option>
+                  <option value="length-long">Length: Long to Short</option>
+                </select>
+              </div>
+              <div class="view-toggle" role="group" aria-label="View toggle">
+                <button type="button" class="active" data-view="grid">Grid</button>
+              </div>
+              <button class="tool-button" id="assistant-compare" disabled>
+                Compare (0)
+              </button>
+              <button class="tool-button" id="assistant-favorites">
+                Favorites (0)
+              </button>
+              <button class="tool-button">Save Search</button>
+            </div>
+          </div>
+
+          <div class="inventory-grid" id="assistant-grid"></div>
+
+          <div class="pagination" id="assistant-pagination"></div>
+        </section>
+      </div>
+
+      <section class="dealer-content">
+        <h2>Dealer Support Included</h2>
+        <p>
+          Every AI search result is backed by our sales team. We are ready to confirm
+          availability, arrange walk-throughs, and line up delivery options that work
+          for your schedule.
+        </p>
+      </section>
+
+      <section class="disclaimer">
+        <strong>Disclaimer:</strong>
+        Prices and availability subject to change without notice. Incentives may vary
+        by model year and location. Estimated payments shown are not a guarantee of
+        financing approval.
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <strong>Happy Camper RV Sales</strong>
+          <p>123 Adventure Way<br>Boise, ID 83702</p>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <p>Sales: (208) 555-0199<br>Service: (208) 555-0188</p>
+        </div>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon-Sat: 9am - 6pm<br>Sun: Closed</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/inventory-data.js"></script>
+    <script src="../scripts/assistant.js"></script>
+  </body>
+</html>
