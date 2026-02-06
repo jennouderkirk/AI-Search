@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Camper RV Sales | New RVs for Sale</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="top-bar">
+        <div class="logo">Happy Camper RV Sales</div>
+        <div class="contact-info">
+          <span>Sales: (208) 555-0199</span>
+          <span>Open Mon-Sat 9am-6pm</span>
+        </div>
+      </div>
+    </header>
+    <nav class="primary-nav">
+      <ul>
+        <li><a href="#">Shop RVs</a></li>
+        <li><a href="#">Specials</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Financing</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="page">
+      <section class="page-heading">
+        <h1>New RVs for Sale</h1>
+        <p>
+          Browse our newest arrivals and find the right RV for your next adventure.
+          Filter by the features that matter most, compare your favorites, and get
+          personalized help from our team.
+        </p>
+      </section>
+
+      <div class="inventory-layout">
+        <aside class="panel filters">
+          <div class="filters-cta">
+            <a class="cta-button" href="search-assistant/">
+              Try Happy Camper, our new AI Inventory Search Assistant!
+            </a>
+          </div>
+          <div class="filter-block">
+            <h3>RV Type</h3>
+            <label><input type="checkbox" checked>Travel Trailer</label>
+            <label><input type="checkbox">Fifth Wheel</label>
+            <label><input type="checkbox">Toy Hauler</label>
+            <label><input type="checkbox">Motorhome</label>
+          </div>
+          <div class="filter-block">
+            <h3>Price Range</h3>
+            <label><input type="checkbox">$25k - $40k</label>
+            <label><input type="checkbox" checked>$40k - $60k</label>
+            <label><input type="checkbox">$60k+</label>
+          </div>
+          <div class="filter-block">
+            <h3>Sleep Capacity</h3>
+            <label><input type="checkbox">Sleeps 4-6</label>
+            <label><input type="checkbox">Sleeps 7-9</label>
+            <label><input type="checkbox">Sleeps 10+</label>
+          </div>
+          <div class="filter-block">
+            <h3>Popular Features</h3>
+            <label><input type="checkbox">Bunkhouse</label>
+            <label><input type="checkbox">Outdoor Kitchen</label>
+            <label><input type="checkbox">Solar Prep</label>
+            <label><input type="checkbox">Auto Leveling</label>
+          </div>
+          <div class="filter-block">
+            <h3>Location</h3>
+            <label><input type="checkbox" checked>Boise, ID</label>
+            <label><input type="checkbox">Meridian, ID</label>
+            <label><input type="checkbox">Nampa, ID</label>
+            <label><input type="checkbox">Caldwell, ID</label>
+          </div>
+        </aside>
+
+        <section class="results">
+          <div class="results-toolbar">
+            <div class="results-count">
+              Showing <strong id="results-count">0</strong> of
+              <strong id="total-count">0</strong> units
+            </div>
+            <div class="toolbar-controls">
+              <div class="sort-control">
+                <label for="sort-select">Sort by</label>
+                <select id="sort-select">
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="length-short">Length: Short to Long</option>
+                  <option value="length-long">Length: Long to Short</option>
+                </select>
+              </div>
+              <div class="view-toggle" role="group" aria-label="View toggle">
+                <button type="button" class="active" data-view="grid">Grid</button>
+                <button type="button" data-view="list">List</button>
+              </div>
+              <button class="tool-button" id="compare-button" disabled>
+                Compare (0)
+              </button>
+              <button class="tool-button" id="favorites-button">
+                Favorites (0)
+              </button>
+            </div>
+          </div>
+
+          <div class="inventory-grid" id="inventory-grid"></div>
+
+          <div class="pagination" id="pagination"></div>
+        </section>
+      </div>
+
+      <section class="dealer-content">
+        <h2>Why Shop Happy Camper RV Sales?</h2>
+        <p>
+          Our Boise-based team hand-picks each RV and walks you through the details
+          that matter most, from tow ratings to family-friendly layouts. We offer
+          on-site service, competitive financing, and flexible delivery options so
+          you can hit the road faster.
+        </p>
+      </section>
+
+      <section class="disclaimer">
+        <strong>Disclaimer:</strong>
+        Prices and availability subject to change without notice. MSRP does not
+        include tax, title, license, freight, or dealer preparation. Estimated
+        payments are for illustration only and may vary based on credit approval.
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <strong>Happy Camper RV Sales</strong>
+          <p>123 Adventure Way<br>Boise, ID 83702</p>
+        </div>
+        <div>
+          <strong>Contact</strong>
+          <p>Sales: (208) 555-0199<br>Service: (208) 555-0188</p>
+        </div>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon-Sat: 9am - 6pm<br>Sun: Closed</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/inventory-data.js"></script>
+    <script src="scripts/listing.js"></script>
+  </body>
+</html>
